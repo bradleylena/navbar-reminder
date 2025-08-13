@@ -1,0 +1,31 @@
+body {
+  background-color: black;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.navbar {
+  display: flex;
+  justify-content: space-around;
+}
+.navlogo {
+  font-size: 15px;
+  margin-right: 30px;
+}
+.navlinks li {
+  display: inline-block;
+  margin-top: 10px;
+}
+.navlinks li a {
+  padding: 10px;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: all 1s ease;
+  font-size: 20px;
+}
+.navlinks li a:hover {
+  background-color: white;
+  color: black;
+}
